@@ -1,0 +1,44 @@
+{
+  "timezone": "Asia/Jakarta",
+  "working_hours": {
+    "start": "09:00",
+    "end": "17:00"
+  },
+  "events": [
+    {
+      "id": "cal-standup",
+      "title": "Team standup",
+      "start": "2026-11-30T10:00:00+07:00",
+      "end": "2026-11-30T11:00:00+07:00",
+      "agent_created": false
+    },
+    {
+      "id": "cal-focus",
+      "title": "Focus day (no meetings)",
+      "start": "2026-12-02T09:00:00+07:00",
+      "end": "2026-12-02T17:00:00+07:00",
+      "agent_created": false
+    },
+    {
+      "id": "cal-training",
+      "title": "Training workshop",
+      "start": "2026-12-03T09:00:00+07:00",
+      "end": "2026-12-03T13:00:00+07:00",
+      "agent_created": false
+    },
+    {
+      "id": "cal-client",
+      "title": "Client calls block",
+      "start": "2026-12-03T14:00:00+07:00",
+      "end": "2026-12-03T17:00:00+07:00",
+      "agent_created": false
+    },
+    {
+      "id": "cal-review",
+      "title": "Friday review",
+      "start": "2026-12-04T15:00:00+07:00",
+      "end": "2026-12-04T16:00:00+07:00",
+      "agent_created": false
+    }
+  ]
+}

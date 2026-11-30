@@ -1,0 +1,18 @@
+{
+  "id": "S9",
+  "thread_id": "t-s9",
+  "from": {
+    "name": "Patch Notes",
+    "email": "digest@patchnotes.example.net"
+  },
+  "to": [
+    "you@agentware.test"
+  ],
+  "participants": [
+    "digest@patchnotes.example.net",
+    "you@agentware.test"
+  ],
+  "date": "2026-11-29T22:10:00+07:00",
+  "subject": "Patch Notes #212: release roundup",
+  "body": "This week's roundup: two bugfix releases, a new export format, and the usual changelog. No action needed."
+}

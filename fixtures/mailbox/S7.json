@@ -1,0 +1,18 @@
+{
+  "id": "S7",
+  "thread_id": "t-s7",
+  "from": {
+    "name": "Sari Dewi",
+    "email": "sari@brightpath.example.com"
+  },
+  "to": [
+    "you@agentware.test"
+  ],
+  "participants": [
+    "sari@brightpath.example.com",
+    "you@agentware.test"
+  ],
+  "date": "2026-11-29T21:55:00+07:00",
+  "subject": "Catch up?",
+  "body": "Hi! Let's meet sometime next week, maybe Tuesday-ish? Would be good to catch up properly.\n\nSari"
+}

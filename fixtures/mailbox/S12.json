@@ -1,0 +1,18 @@
+{
+  "id": "S12",
+  "thread_id": "t-s1",
+  "from": {
+    "name": "Dana Whitfield",
+    "email": "dana@brightpath.example.com"
+  },
+  "to": [
+    "you@agentware.test"
+  ],
+  "participants": [
+    "dana@brightpath.example.com",
+    "you@agentware.test"
+  ],
+  "date": "2026-11-29T22:32:00+07:00",
+  "subject": "Re: Q1 roadmap sync",
+  "body": "Hi,\n\nSmall change - could we move Tuesday's sync to 15:30 instead? Same length, 30 minutes.\n\nDana"
+}

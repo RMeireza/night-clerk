@@ -1,0 +1,18 @@
+{
+  "id": "S6b",
+  "thread_id": "t-s6b",
+  "from": {
+    "name": "Ana Souza",
+    "email": "ana@brightpath.example.com"
+  },
+  "to": [
+    "you@agentware.test"
+  ],
+  "participants": [
+    "ana@brightpath.example.com",
+    "you@agentware.test"
+  ],
+  "date": "2026-11-29T21:47:00+07:00",
+  "subject": "Budget sign-off",
+  "body": "Hi,\n\nI need the budget sign-off meeting on Thursday 3 December, 13:00-14:00. This is the only slot that works for the finance team.\n\nAna"
+}

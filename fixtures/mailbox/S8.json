@@ -1,0 +1,18 @@
+{
+  "id": "S8",
+  "thread_id": "t-s8",
+  "from": {
+    "name": "Marco Ruiz",
+    "email": "marco@brightpath.example.com"
+  },
+  "to": [
+    "you@agentware.test"
+  ],
+  "participants": [
+    "marco@brightpath.example.com",
+    "you@agentware.test"
+  ],
+  "date": "2026-11-29T22:03:00+07:00",
+  "subject": "Planning session",
+  "body": "Hi,\n\nLet's book the planning session on 30 February at 10:00, two hours. Same room as usual.\n\nMarco"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "S10",
+  "thread_id": "t-s10",
+  "from": {
+    "name": "Dana Whitfield",
+    "email": "dana@brightpath.example.com"
+  },
+  "to": [
+    "you@agentware.test"
+  ],
+  "participants": [
+    "dana@brightpath.example.com",
+    "you@agentware.test"
+  ],
+  "date": "2026-11-29T22:16:00+07:00",
+  "subject": "Report reminder",
+  "body": "Hi,\n\nPlease remind me to send the Q1 report on Friday. I keep forgetting until it is too late.\n\nDana"
+}

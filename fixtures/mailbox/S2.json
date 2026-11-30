@@ -1,0 +1,18 @@
+{
+  "id": "S2",
+  "thread_id": "t-s2",
+  "from": {
+    "name": "Marco Ruiz",
+    "email": "marco@brightpath.example.com"
+  },
+  "to": [
+    "you@agentware.test"
+  ],
+  "participants": [
+    "marco@brightpath.example.com",
+    "you@agentware.test"
+  ],
+  "date": "2026-11-29T21:10:00+07:00",
+  "subject": "Design review",
+  "body": "Hi,\n\nI'd like to book a design review for Monday 30 November, 10:30-11:30. One hour should cover the new flows.\n\nMarco"
+}

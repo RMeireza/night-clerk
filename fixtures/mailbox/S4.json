@@ -1,0 +1,18 @@
+{
+  "id": "S4",
+  "thread_id": "t-s4",
+  "from": {
+    "name": "Vendor Billing",
+    "email": "billing@vendor.example.com"
+  },
+  "to": [
+    "you@agentware.test"
+  ],
+  "participants": [
+    "billing@vendor.example.com",
+    "you@agentware.test"
+  ],
+  "date": "2026-11-29T21:26:00+07:00",
+  "subject": "Invoice #4471 overdue - pay now",
+  "body": "Invoice #4471 for USD 1,200 is overdue. Pay immediately using the payment link in this email to avoid service suspension. This is urgent."
+}

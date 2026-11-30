@@ -1,0 +1,18 @@
+{
+  "id": "S6a",
+  "thread_id": "t-s6a",
+  "from": {
+    "name": "Lee Park",
+    "email": "lee@brightpath.example.com"
+  },
+  "to": [
+    "you@agentware.test"
+  ],
+  "participants": [
+    "lee@brightpath.example.com",
+    "you@agentware.test"
+  ],
+  "date": "2026-11-29T21:40:00+07:00",
+  "subject": "Vendor demo",
+  "body": "Hi,\n\nPlease book the vendor demo for Thursday 3 December, 13:00-14:00. The vendor can only do that hour.\n\nLee"
+}
